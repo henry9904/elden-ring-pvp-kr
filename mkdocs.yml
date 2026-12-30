@@ -86,6 +86,8 @@ nav:
       - 직검 가이드: guides/Straight_Sword_Guide_KR.md
       - 할버드 가이드: guides/Halberd_Guide_KR.md
       - 카타나 가이드: guides/Katana_Guide_KR.md
+    - 매치업:
+      - 할액스 (할버드 + 도끼): guides/Halaxe_Matchup_KR.md
     - 정보:
       - PvP 자료 모음: info/PvP_Resources_KR.md
       - PvP 용어 사전: info/PvP_Lexicon_KR.md
